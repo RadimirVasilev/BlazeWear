@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="bg">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BlazeWear | Admin Panel</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body class="admin-body">
+
+  <div class="admin-app">
+    <aside class="sidebar">
+      <div class="brand-wrap">
+        <a href="index.html" class="brand-mini">
+          <img src="https://i.postimg.cc/QthCGNqV/logo.png" alt="BlazeWear logo">
+          <span>BlazeWear</span>
+        </a>
+      </div>
+
+      <nav class="side-nav">
+        <a href="#" class="side-link active" id="navDashboard">Dashboard</a>
+        <a href="#" class="side-link" id="navUsers">Users</a>
+        <a href="#" class="side-link" id="navOrders">Orders</a>
+        <a href="#" class="side-link" id="navReviews">Reviews</a>
+      </nav>
+
+      <div class="side-footer">
+        <button id="btnBackToSite" class="back-site-btn" type="button">← Към сайта</button>
+        <button id="btnLogout" class="logout-btn" type="button">Изход</button>
+      </div>
+    </aside>
+
+    <main class="admin-main">
+      <header class="topbar">
+        <div>
+          <h1>Admin Dashboard</h1>
+          <p>Управлявай продукти и потребители</p>
+        </div>
+
+        <div class="me-card">
+          <div class="me-meta">
+            <strong id="meEmail">—</strong>
+            <span id="meRole">admin</span>
+          </div>
+        </div>
+      </header>
+
+      <section class="stats-grid">
+        <article class="stat-card">
+          <div class="stat-title">Products</div>
+          <div class="stat-value" id="count">0</div>
+        </article>
+
+        <article class="stat-card">
+          <div class="stat-title">Role system</div>
+          <div class="stat-note">0 = user / 1 = admin</div>
+        </article>
+
+        <article class="stat-card">
+          <div class="stat-title">Audience</div>
+          <div class="stat-note">men / women / kids</div>
+        </article>
+      </section>
+
+      <section class="toolbar">
+        <div class="toolbar-left">
+          <input id="q" class="input" type="text" placeholder="Търси продукт...">
+          <input id="priceMin" class="input small" type="number" min="0" step="0.01" placeholder="Мин цена">
+          <input id="priceMax" class="input small" type="number" min="0" step="0.01" placeholder="Макс цена">
+        </div>
+
+        <div class="toolbar-right">
+          <div id="catChips" class="chips"></div>
+          <button id="btnClear" class="btn btn-ghost" type="button">Clear</button>
+          <button id="btnOpenUsers" class="btn btn-ghost" type="button">Users</button>
+          <button id="btnAddProduct" class="btn btn-primary" type="button">+ Add Product</button>
+        </div>
+      </section>
+
+      <section class="products-section" id="productsSection">
+        <div id="empty" class="empty-state" hidden>Няма продукти по тези филтри.</div>
+        <div id="grid" class="products-grid"></div>
+      </section>
+
+      <section class="orders-section" id="ordersSection" hidden>
+        <div class="orders-headline">
+          <div>
+            <h2>Поръчки</h2>
+            <p>Списък с поръчки и продуктите към тях</p>
+          </div>
+          <button id="btnReloadOrders" class="btn btn-ghost" type="button">Обнови</button>
+        </div>
+
+        <div id="ordersEmpty" class="empty-state" hidden>Няма намерени поръчки.</div>
+        <div id="ordersList" class="orders-list"></div>
+      </section>
+
+      <section class="orders-section" id="reviewsSection" hidden>
+        <div class="orders-headline">
+          <div>
+            <h2>Ревюта</h2>
+            <p>Всички ревюта от потребители</p>
+          </div>
+          <button id="btnReloadReviews" class="btn btn-ghost" type="button">Обнови</button>
+        </div>
+
+        <div id="reviewsList" class="orders-list"></div>
+      </section>
+    </main>
+  </div>
+
+  <div class="modal-backdrop" id="productModal" aria-hidden="true">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3 id="productModalTitle">Add Product</h3>
+        <button class="icon-x" data-closeProduct type="button">×</button>
+      </div>
+
+      <div class="modal-body form-grid">
+        <label class="field">
+          <span>Име</span>
+          <input id="pName" type="text" placeholder="Име на продукта">
+        </label>
+
+        <label class="field">
+          <span>За кого е</span>
+          <select id="pAudience">
+            <option value="men">Мъже</option>
+            <option value="women">Жени</option>
+            <option value="kids">Деца</option>
+          </select>
+        </label>
+
+        <label class="field">
+          <span>Вид продукт</span>
+          <select id="pType"></select>
+        </label>
+
+        <label class="field">
+          <span>Главна категория</span>
+          <select id="pMainCategory">
+            <option value="new">Нови</option>
+            <option value="apex">Дрехи</option>
+            <option value="shoes">Обувки</option>
+            <option value="accessories">Аксесоари</option>
+            <option value="sport">Спорт</option>
+            <option value="sale">Разпродажба</option>
+          </select>
+        </label>
+
+        <label class="field">
+          <span>Подкатегория</span>
+          <select id="pSubcategory"></select>
+        </label>
+
+        <label class="field">
+          <span>Цена</span>
+          <input id="pPrice" type="number" min="0" step="0.01" placeholder="0.00">
+        </label>
+
+        <label class="field">
+          <span>Обща наличност</span>
+          <input id="pStock" type="number" min="0" step="1" placeholder="0" readonly>
+        </label>
+
+        <div class="field full">
+          <span>Наличност по размер</span>
+          <div class="size-stock-grid">
+            <label>S <input id="pStockS" type="number" min="0" step="1" value="0"></label>
+            <label>M <input id="pStockM" type="number" min="0" step="1" value="0"></label>
+            <label>L <input id="pStockL" type="number" min="0" step="1" value="0"></label>
+            <label>XL <input id="pStockXL" type="number" min="0" step="1" value="0"></label>
+          </div>
+        </div>
+
+        <label class="field full">
+          <span>Image URL</span>
+          <input id="pImg" type="url" placeholder="https://...">
+        </label>
+
+        <label class="field full">
+          <span>Video URL (по желание)</span>
+          <input id="pVideoUrl" type="url" placeholder="https://.../video.mp4">
+        </label>
+
+        <label class="field full">
+          <span>Или качи видео (.mp4)</span>
+          <input id="pVideoFile" type="file" accept="video/mp4">
+        </label>
+
+        <div class="field full">
+          <span>Преглед на снимката</span>
+          <div class="image-preview-wrap">
+            <img id="pImgPreview" class="image-preview" src="https://dummyimage.com/600x420/111/fff&text=No+Image" alt="Preview">
+          </div>
+        </div>
+
+        <label class="field full">
+          <span>Описание</span>
+          <textarea id="pDescription" rows="5" placeholder="Описание на продукта"></textarea>
+        </label>
+      </div>
+
+      <div class="modal-actions">
+        <button class="btn btn-ghost" data-closeProduct type="button">Cancel</button>
+        <button id="btnSaveProduct" class="btn btn-primary" type="button">Save</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="usersModal" aria-hidden="true">
+    <div class="modal-card large">
+      <div class="modal-head">
+        <h3>Users</h3>
+        <button class="icon-x" data-close type="button">×</button>
+      </div>
+
+      <div class="modal-body">
+        <div class="users-tools">
+          <input id="adminEmailInput" class="input" type="email" placeholder="Въведи email за admin">
+          <button id="btnAddAdminByEmail" class="btn btn-primary" type="button">Add admin</button>
+        </div>
+
+        <div class="users-head">
+          <div>Email</div>
+          <div>Role</div>
+          <div style="text-align:right">Actions</div>
+        </div>
+
+        <div id="usersRows" class="users-rows"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="image-lightbox" id="imageLightbox" aria-hidden="true">
+    <div class="lightbox-overlay"></div>
+    <div class="lightbox-content">
+      <button class="lightbox-close" id="lightboxClose" type="button">×</button>
+      <img id="lightboxImg" src="" alt="Product image">
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/supabaseClient.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

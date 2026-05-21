@@ -1,0 +1,891 @@
+<!doctype html>
+<html lang="bg">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Blaze Wear</title>
+
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/kids.css">
+  <link rel="stylesheet" href="css/cart.css">
+  <link rel="stylesheet" href="css/payment.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body class="cart-loading">
+
+  <header class="site-header">
+    <div class="header-inner">
+
+      <div class="header-left">
+        <a href="index.html" class="brand">
+          <img
+            src="https://i.postimg.cc/QthCGNqV/logo.png"
+            alt="Blaze Wear logo"
+            class="logo-img"
+            height="36"
+            width="36"
+          >
+          <span class="logo-text">Blaze Wear</span>
+        </a>
+      </div>
+
+      <div class="header-center">
+        <div class="nav-shell">
+
+          <nav class="nav nav-primary" aria-label="Main Sections">
+            <ul>
+              <li><a href="index.html">Начало</a></li>
+              <li><a href="men.html">Мъже</a></li>
+              <li><a href="women.html">Жени</a></li>
+              <li><a href="kids.html" class="active">Деца</a></li>
+            </ul>
+          </nav>
+
+          <nav class="nav nav-secondary" aria-label="Category Navigation">
+            <ul>
+              <li><a href="category-kids.html?cat=new">Нови</a></li>
+
+              <li class="has-dropdown has-mega">
+                <a href="category-kids.html?cat=clothes">Дрехи</a>
+                <div class="mega-menu">
+                  <div class="mega-col">
+                    <h4>Горни</h4>
+                    <a href="category-kids.html?cat=tshirts">Тениски</a>
+                    <a href="category-kids.html?cat=sweatshirts">Блузи &amp; суитшърти</a>
+                    <a href="category-kids.html?cat=shirts">Ризи</a>
+                    <a href="category-kids.html?cat=jackets">Якета &amp; палта</a>
+                  </div>
+                  <div class="mega-col">
+                    <h4>Долни</h4>
+                    <a href="category-kids.html?cat=jeans">Дънки</a>
+                    <a href="category-kids.html?cat=pants">Панталони</a>
+                    <a href="category-kids.html?cat=skirts">Поли</a>
+                  </div>
+                  <div class="mega-col">
+                    <h4>Препоръчваме</h4>
+                    <a href="category-kids.html?cat=bestsellers">Best sellers</a>
+                    <a href="category-kids.html?cat=new">Нови колекции</a>
+                    <a href="category-kids.html?cat=streetwear">Streetwear picks</a>
+                  </div>
+                </div>
+              </li>
+
+              <li class="has-dropdown has-mega">
+                <a href="category-kids.html?cat=shoes">Обувки</a>
+                <div class="mega-menu">
+                  <div class="mega-col">
+                    <h4>Маратонки</h4>
+                    <a href="category-kids.html?cat=lifestyleSneakers">Lifestyle</a>
+                    <a href="category-kids.html?cat=runningSneakers">Running</a>
+                  </div>
+                  <div class="mega-col">
+                    <h4>Боти &amp; ботуши</h4>
+                    <a href="category-kids.html?cat=everydayBoots">Ежедневни</a>
+                    <a href="category-kids.html?cat=treckingBoots">Трекинг</a>
+                  </div>
+                  <div class="mega-col">
+                    <h4>Акценти</h4>
+                    <a href="category-kids.html?cat=premiumShoes">Premium модели</a>
+                    <a href="category-kids.html?cat=outdoorShoes">Outdoor</a>
+                  </div>
+                </div>
+              </li>
+
+              <li class="has-dropdown has-mega">
+                <a href="category-kids.html?cat=accessories">Аксесоари</a>
+                <div class="mega-menu">
+                  <div class="mega-col">
+                    <h4>Street essentials</h4>
+                    <a href="category-kids.html?cat=streetHat">Шапки</a>
+                    <a href="category-kids.html?cat=streetBackpacks">Раници</a>
+                    <a href="category-kids.html?cat=streetBags">Чанти</a>
+                    <a href="category-kids.html?cat=belts">Колани</a>
+                  </div>
+                  <div class="mega-col">
+                    <h4>Зима</h4>
+                    <a href="category-kids.html?cat=winterScarves">Шалове</a>
+                    <a href="category-kids.html?cat=winterGloves">Ръкавици</a>
+                    <a href="category-kids.html?cat=winterHatsAndHoods">Шапки &amp; качулки</a>
+                  </div>
+                  <div class="mega-col">
+                    <h4>Още</h4>
+                    <a href="category-kids.html?cat=allAccessories">Всички аксесоари</a>
+                  </div>
+                </div>
+              </li>
+
+              <li><a href="category-kids.html?cat=sport">Спорт</a></li>
+              <li><a href="category-kids.html?cat=sale" class="nav-sale">Разпродажба</a></li>
+            </ul>
+          </nav>
+
+        </div>
+      </div>
+
+      <div class="header-right">
+        <div class="site-search" data-site-search>
+          <button class="icon-btn search-toggle" aria-label="Търсене" aria-expanded="false" type="button">🔍</button>
+          <form class="search-form" role="search" aria-label="Търсене на продукти">
+            <input class="search-input" type="search" placeholder="Търси продукт…" autocomplete="off" aria-label="Въведи търсене">
+          </form>
+          <div class="search-results" role="listbox" aria-label="Резултати от търсенето"></div>
+        </div>
+
+        <div class="account-wrap" id="accountWrap">
+          <button
+            class="icon-btn account-btn"
+            id="accountBtn"
+            aria-label="profile"
+            aria-haspopup="menu"
+            aria-expanded="false"
+            type="button"
+          >
+            👤
+          </button>
+
+          <div class="account-pop" role="menu" aria-label="Account menu">
+            <div class="account-pop-title">Моят акаунт</div>
+
+            <div class="account-actions" id="accountActions">
+              <a class="account-action primary" href="login.html">Влез в акаунта си</a>
+              <a class="account-action" href="register.html">Нов акаунт</a>
+            </div>
+          </div>
+        </div>
+
+        <button class="icon-btn cart-btn" id="cartOpenBtn" aria-label="cart" type="button">
+          🛒
+          <span class="cart-badge" id="cartBadge">3</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="kids-main">
+
+    <section class="kids-hero" id="kids-hero">
+      <div class="kids-hero-inner">
+        <div class="kids-hero-text">
+          <p class="kids-hero-kicker">NEW SEASON • MINI BLAZE</p>
+          <h1>Колекция за малките пламъчета</h1>
+          <p class="kids-hero-sub">
+            Цветни, удобни и издръжливи дрехи за училище, игри и големи приключения.
+          </p>
+          <a href="#dynamic-kids-sections" class="btn btn-primary kids-hero-btn">Виж колекцията</a>
+        </div>
+        <div class="kids-hero-image">
+          <div class="kids-hero-placeholder">
+            Тук постави весела снимка от детската кампания
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="kids-brands" aria-label="Марки">
+      <div class="kids-brands-track">
+        <span>MINI BLAZE</span>
+        <span>PLAYGROUND GEAR</span>
+        <span>COLOR POP</span>
+        <span>SCHOOL HERO</span>
+        <span>MINI STREET</span>
+        <span>MINI BLAZE</span>
+        <span>PLAYGROUND GEAR</span>
+        <span>COLOR POP</span>
+        <span>SCHOOL HERO</span>
+        <span>MINI STREET</span>
+      </div>
+    </section>
+
+    <section class="kids-admin-tools" id="kidsAdminTools" hidden>
+      <div class="kids-admin-tools-inner">
+        <button type="button" class="admin-add-section-btn" id="openAddSectionModal">
+          + Добави категория
+        </button>
+      </div>
+    </section>
+
+    <div id="dynamic-kids-sections"></div>
+
+  </main>
+
+  <div class="admin-modal-backdrop" id="adminSectionModal" hidden>
+    <div class="admin-modal">
+      <div class="admin-modal-header">
+        <h3>Добавяне на категория</h3>
+        <button type="button" class="admin-modal-close" id="closeAddSectionModal" aria-label="Затвори">×</button>
+      </div>
+
+      <form id="addSectionForm" class="admin-section-form">
+        <div class="admin-form-row">
+          <label for="sectionTitle">Име на категория</label>
+          <input id="sectionTitle" name="sectionTitle" type="text" placeholder="Пример: Якета" required>
+        </div>
+
+        <div class="admin-form-row">
+          <label for="sectionMatchCategory">Категория за съвпадение</label>
+          <input id="sectionMatchCategory" name="sectionMatchCategory" type="text" placeholder="Пример: якета" required>
+        </div>
+
+        <div class="admin-form-row">
+          <label for="sectionDescription">Описание</label>
+          <textarea id="sectionDescription" name="sectionDescription" rows="3" placeholder="Кратко описание на секцията"></textarea>
+        </div>
+
+        <div class="admin-form-row">
+          <label for="sectionSlug">Slug</label>
+          <input id="sectionSlug" name="sectionSlug" type="text" placeholder="Пример: yaketa">
+        </div>
+
+        <div class="admin-form-actions">
+          <button type="button" class="admin-form-cancel" id="cancelAddSection">Отказ</button>
+          <button type="submit" class="admin-form-save">Запази категория</button>
+        </div>
+
+        <p class="admin-form-message" id="addSectionMessage"></p>
+      </form>
+    </div>
+  </div>
+
+  <aside id="cartPanel" class="shop-cart-panel" aria-hidden="true">
+    <div class="cart-header">
+      <h3>Вашата количка</h3>
+      <button id="cartClose" class="cart-close" aria-label="Затвори" type="button">×</button>
+    </div>
+
+    <div id="cartContents" class="cart-contents">
+      <p class="cart-empty">В момента количката е празна</p>
+    </div>
+
+    <div class="cart-footer">
+      <div class="cart-sum">Общо: <strong id="cartTotal">€0.00</strong></div>
+      <button id="checkoutBtn" class="cart-checkout" type="button">Купи сега</button>
+    </div>
+  </aside>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <span class="logo-icon">🔥</span> <strong>BlazeWear</strong> — All rights reserved
+      </div>
+      <div class="footer-center">
+        <nav class="footer-nav">
+          <a href="index.html">Начало</a> ·
+          <a href="about.html">Относно</a> ·
+          <a href="shop.html">Магазин</a>
+        </nav>
+      </div>
+      <div class="footer-right">
+        <div class="contacts">
+          <div>contact@blazewear.example</div>
+          <div>+359 88 000 0000</div>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <!-- PAYMENT MODAL -->
+<div id="paymentModal" class="payment-modal" aria-hidden="true">
+  <div class="payment-modal-backdrop" data-close="true"></div>
+
+  <div class="payment-modal-panel" role="dialog" aria-modal="true" aria-labelledby="pmTitle">
+    <button type="button" class="pm-close" aria-label="Затвори">×</button>
+
+    <h3 id="pmTitle">Плащане</h3>
+
+    <div id="pmSavedWrapper" class="pm-saved" style="display:none;">
+      <span id="pmSavedLabel"></span>
+      <button type="button" id="useSavedCardBtn" class="pm-btn-secondary pm-btn-small">
+        Използвай тази карта
+      </button>
+    </div>
+
+    <form id="paymentForm">
+      <label for="pmethod">Метод на плащане</label>
+      <select id="pmethod" name="pmethod">
+        <option value="">Избери метод…</option>
+        <option value="visa">Visa</option>
+        <option value="mastercard">Mastercard</option>
+        <option value="amex">American Express</option>
+      </select>
+
+      <label for="cardNumber">Номер на карта</label>
+      <input id="cardNumber" name="cardNumber" type="text" inputmode="numeric" autocomplete="cc-number" placeholder="1234 5678 9012 3456" />
+
+      <div class="pm-row">
+        <div class="pm-col small">
+          <label for="expMonth">Месец</label>
+          <select id="expMonth" name="expMonth">
+            <option value="">Месец</option>
+          </select>
+        </div>
+
+        <div class="pm-col small">
+          <label for="expYear">Година</label>
+          <select id="expYear" name="expYear">
+            <option value="">Година</option>
+          </select>
+        </div>
+
+        <div class="pm-col small">
+          <label for="cardCvc">CVC</label>
+          <input id="cardCvc" name="cardCvc" type="password" inputmode="numeric" autocomplete="cc-csc" placeholder="123" />
+        </div>
+      </div>
+
+      <div class="pm-actions">
+        <button type="submit" class="pm-btn-primary">Потвърди плащането</button>
+        <button id="saveCardBtn" class="pm-btn-secondary" type="button">Запази картата</button>
+      </div>
+
+      <div id="pmMessage" class="pm-message"></div>
+    </form>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/supabaseClient.js"></script>
+  <script src="js/supabase-products.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/category.js"></script>
+  <script src="js/auth.js"></script>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const supabase = window.sb || window.supabaseClient || null;
+      const container = document.getElementById("dynamic-kids-sections");
+      const adminTools = document.getElementById("kidsAdminTools");
+      const modal = document.getElementById("adminSectionModal");
+      const openModalBtn = document.getElementById("openAddSectionModal");
+      const closeModalBtn = document.getElementById("closeAddSectionModal");
+      const cancelModalBtn = document.getElementById("cancelAddSection");
+      const addSectionForm = document.getElementById("addSectionForm");
+      const addSectionMessage = document.getElementById("addSectionMessage");
+      const sectionTitleInput = document.getElementById("sectionTitle");
+      const sectionMatchCategoryInput = document.getElementById("sectionMatchCategory");
+      const sectionSlugInput = document.getElementById("sectionSlug");
+      const sectionDescriptionInput = document.getElementById("sectionDescription");
+
+      if (!container) return;
+      if (modal) modal.hidden = true;
+
+      const OWNER_EMAIL = "radimirvasilev4@gmail.com";
+      const PAGE_KEY = "kids";
+      const SECTION_LIMIT = 8;
+
+      const fallbackSections = [
+        {
+          key: "new-season",
+          title: "Ново за сезона",
+          description: "Подбрани нови детски предложения от базата данни.",
+          matchCategories: ["нови", "ново", "new", "нова колекция"],
+          sort_order: 1
+        },
+        {
+          key: "school-jackets",
+          title: "За училище",
+          description: "Детски якета, комплекти и предложения за училище.",
+          matchCategories: ["якета", "jacket", "jackets", "училище", "school"],
+          sort_order: 2
+        }
+      ];
+
+      let currentSections = [...fallbackSections];
+
+      function normalize(value) {
+        return String(value || "")
+          .toLowerCase()
+          .trim()
+          .replace(/&/g, "и")
+          .replace(/\s+/g, " ");
+      }
+
+      function slugify(value) {
+        const map = {
+          "а":"a","б":"b","в":"v","г":"g","д":"d","е":"e","ж":"zh","з":"z","и":"i","й":"y",
+          "к":"k","л":"l","м":"m","н":"n","о":"o","п":"p","р":"r","с":"s","т":"t","у":"u",
+          "ф":"f","х":"h","ц":"ts","ч":"ch","ш":"sh","щ":"sht","ъ":"a","ь":"y","ю":"yu","я":"ya"
+        };
+
+        return String(value || "")
+          .toLowerCase()
+          .split("")
+          .map(ch => map[ch] || ch)
+          .join("")
+          .replace(/[^a-z0-9]+/g, "-")
+          .replace(/^-+|-+$/g, "")
+          .replace(/-{2,}/g, "-");
+      }
+
+      function escapeHtml(text) {
+        return String(text || "")
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#039;");
+      }
+
+      function getField(obj, keys) {
+        for (const key of keys) {
+          if (obj && obj[key] !== undefined && obj[key] !== null && obj[key] !== "") {
+            return obj[key];
+          }
+        }
+        return "";
+      }
+
+      function isValidImageUrl(value) {
+        const str = String(value || "").trim();
+        return /^https?:\/\//i.test(str) || /^\/[^/]/.test(str) || /^\.\.?\//.test(str);
+      }
+
+      function getProductAudience(product) {
+        return normalize(getField(product, [
+          "gender",
+          "audience",
+          "for_gender",
+          "for_who",
+          "target_gender",
+          "sex",
+          "category"
+        ]));
+      }
+
+      function getProductCategoryCandidates(product) {
+        const fields = [
+          getField(product, ["subcategory", "sub_category", "subCategory"]),
+          getField(product, ["type", "product_type", "kind"]),
+          getField(product, ["category_name", "section_name"]),
+          getField(product, ["description"]),
+          getField(product, ["name", "title", "product_name"])
+        ];
+
+        return fields
+          .map(v => normalize(v))
+          .filter(Boolean);
+      }
+
+      function getProductTitle(product) {
+        return getField(product, ["name", "title", "product_name"]) || "Без име";
+      }
+
+      function getProductPrice(product) {
+        const raw = getField(product, ["price", "sale_price", "final_price"]);
+        const num = Number(raw);
+        return Number.isFinite(num) ? num : 0;
+      }
+
+      function getProductImage(product) {
+        const candidate = getField(product, [
+          "image",
+          "image_url",
+          "img",
+          "img_url",
+          "photo",
+          "photo_url",
+          "thumbnail",
+          "preview_url"
+        ]);
+
+        return isValidImageUrl(candidate) ? candidate : "";
+      }
+
+      function getProductId(product) {
+        return getField(product, ["id", "slug", "product_id"]) || crypto.randomUUID();
+      }
+
+      function formatPrice(price) {
+        return `€${Number(price).toFixed(2)}`;
+      }
+
+      function isKidsProduct(product) {
+        const audience = getProductAudience(product);
+        return [
+          "деца",
+          "дете",
+          "kids",
+          "kid",
+          "child",
+          "children",
+          "детски"
+        ].includes(audience);
+      }
+
+      function sectionMatchesProduct(product, section) {
+        const candidates = getProductCategoryCandidates(product);
+        const targets = Array.isArray(section.matchCategories)
+          ? section.matchCategories
+          : String(section.match_category || "")
+              .split(",")
+              .map(x => x.trim())
+              .filter(Boolean);
+
+        const normalizedTargets = targets.map(normalize);
+
+        return candidates.some(candidate =>
+          normalizedTargets.some(target =>
+            candidate === target ||
+            candidate.includes(target) ||
+            target.includes(candidate)
+          )
+        );
+      }
+
+      function chunkArray(arr, size) {
+        const chunks = [];
+        for (let i = 0; i < arr.length; i += size) {
+          chunks.push(arr.slice(i, i + size));
+        }
+        return chunks;
+      }
+
+      function createProductCard(product) {
+        const id = encodeURIComponent(getProductId(product));
+        const title = escapeHtml(getProductTitle(product));
+        const price = formatPrice(getProductPrice(product));
+        const image = getProductImage(product);
+
+        return `
+          <article class="kids-product-card">
+            <a href="productKids.html?id=${id}" class="kids-product-thumb">
+              ${
+                image
+                  ? `<img src="${image}" alt="${title}">`
+                  : `<div class="kids-product-img-placeholder">Няма снимка</div>`
+              }
+            </a>
+            <div class="kids-product-meta">
+              <h3>${title}</h3>
+              <div class="kids-product-price">${price}</div>
+            </div>
+          </article>
+        `;
+      }
+
+      function createSection(section, products, pageIndex) {
+        const sectionKey = section.key || section.slug || slugify(section.title || "section");
+        const sectionTitle = escapeHtml(section.title || "Категория");
+        const sectionDescription = escapeHtml(section.description || "");
+        const suffix = pageIndex > 0 ? ` <span class="kids-section-badge">${pageIndex + 1}</span>` : "";
+
+        return `
+          <section class="kids-section" id="${sectionKey}-${pageIndex + 1}" aria-label="${sectionTitle}">
+            <header class="kids-section-header">
+              <div class="kids-section-header-top">
+                <h2>${sectionTitle}${suffix}</h2>
+
+                ${
+                  section.id && !adminTools.hidden
+                    ? `<button class="delete-section-btn" data-id="${section.id}" type="button" aria-label="Изтрий категория">🗑</button>`
+                    : ""
+                }
+              </div>
+
+              <p>${sectionDescription}</p>
+            </header>
+            <div class="kids-products-grid">
+              ${products.map(createProductCard).join("")}
+            </div>
+          </section>
+        `;
+      }
+
+      function createEmptySection(section) {
+        const sectionTitle = escapeHtml(section.title || "Категория");
+        const sectionDescription = escapeHtml(section.description || "");
+
+        return `
+          <section class="kids-section kids-section-no-products" aria-label="${sectionTitle}">
+            <header class="kids-section-header">
+              <div class="kids-section-header-top">
+                <h2>${sectionTitle}</h2>
+
+                ${
+                  section.id && !adminTools.hidden
+                    ? `<button class="delete-section-btn" data-id="${section.id}" type="button" aria-label="Изтрий категория">🗑</button>`
+                    : ""
+                }
+              </div>
+
+              <p>${sectionDescription}</p>
+            </header>
+            <div class="kids-section-empty-box">
+              <p>Все още няма продукти в тази категория.</p>
+            </div>
+          </section>
+        `;
+      }
+
+      function getProductsFromWindow() {
+        if (Array.isArray(window.BLAZE_PRODUCTS) && window.BLAZE_PRODUCTS.length) {
+          return window.BLAZE_PRODUCTS;
+        }
+        if (Array.isArray(window.products) && window.products.length) {
+          return window.products;
+        }
+        return [];
+      }
+
+      function attachDeleteHandlers() {
+        document.querySelectorAll(".delete-section-btn").forEach((btn) => {
+          btn.addEventListener("click", async () => {
+            const id = btn.dataset.id;
+            if (!id || !supabase) return;
+
+            const confirmDelete = confirm("Сигурен ли си, че искаш да изтриеш категорията?");
+            if (!confirmDelete) return;
+
+            try {
+              const { error } = await supabase
+                .from("page_sections")
+                .delete()
+                .eq("id", id);
+
+              if (error) throw error;
+
+              alert("Категорията е изтрита!");
+              await refreshRenderedSections();
+            } catch (err) {
+              console.error(err);
+              alert("Грешка при изтриване!");
+            }
+          });
+        });
+      }
+
+      function renderSections(allProducts, sections) {
+        container.innerHTML = "";
+
+        const sortedSections = [...sections].sort((a, b) => {
+          const aOrder = Number(a.sort_order || 0);
+          const bOrder = Number(b.sort_order || 0);
+          return aOrder - bOrder;
+        });
+
+        sortedSections.forEach(section => {
+          const matched = allProducts.filter(product =>
+            isKidsProduct(product) && sectionMatchesProduct(product, section)
+          );
+
+          if (!matched.length) {
+            container.insertAdjacentHTML("beforeend", createEmptySection(section));
+            return;
+          }
+
+          const chunks = chunkArray(matched, SECTION_LIMIT);
+          chunks.forEach((chunk, index) => {
+            container.insertAdjacentHTML("beforeend", createSection(section, chunk, index));
+          });
+        });
+
+        if (!sortedSections.length) {
+          container.innerHTML = `
+            <section class="kids-section">
+              <header class="kids-section-header">
+                <h2>Няма категории</h2>
+                <p>Все още няма създадени категории за тази страница.</p>
+              </header>
+            </section>
+          `;
+        }
+
+        attachDeleteHandlers();
+      }
+
+      async function loadSectionsFromDatabase() {
+        if (!supabase) {
+          currentSections = [...fallbackSections];
+          return currentSections;
+        }
+
+        try {
+          const { data, error } = await supabase
+            .from("page_sections")
+            .select("*")
+            .eq("page_key", PAGE_KEY)
+            .eq("is_active", true)
+            .order("sort_order", { ascending: true });
+
+          if (error) throw error;
+
+          if (Array.isArray(data) && data.length) {
+            currentSections = data.map(row => ({
+              id: row.id,
+              key: row.slug || slugify(row.title),
+              title: row.title,
+              description: row.description || "",
+              matchCategories: String(row.match_category || "")
+                .split(",")
+                .map(x => x.trim())
+                .filter(Boolean),
+              sort_order: row.sort_order || 0
+            }));
+            return currentSections;
+          }
+
+          currentSections = [...fallbackSections];
+          return currentSections;
+        } catch (err) {
+          console.warn("Неуспешно зареждане на page_sections. Ползвам fallback секции.", err);
+          currentSections = [...fallbackSections];
+          return currentSections;
+        }
+      }
+
+      async function detectAdmin() {
+        if (!supabase) return false;
+
+        try {
+          const { data: authData, error: authErr } = await supabase.auth.getUser();
+          const user = authData?.user;
+
+          if (authErr || !user) return false;
+
+          if (String(user.email || "").toLowerCase() === OWNER_EMAIL.toLowerCase()) {
+            return true;
+          }
+
+          const { data: profile } = await supabase
+            .from("profiles")
+            .select("role, email")
+            .eq("id", user.id)
+            .maybeSingle();
+
+          const profileEmail = String(profile?.email || "").toLowerCase();
+          const profileRole = String(profile?.role || "").toLowerCase();
+
+          return profileEmail === OWNER_EMAIL.toLowerCase() || profileRole === "admin";
+        } catch (err) {
+          console.warn("Грешка при admin проверката.", err);
+          return false;
+        }
+      }
+
+      function openModal() {
+        if (!modal) return;
+        modal.hidden = false;
+        document.body.classList.add("modal-open");
+        addSectionMessage.textContent = "";
+      }
+
+      function closeModal() {
+        if (!modal) return;
+        modal.hidden = true;
+        document.body.classList.remove("modal-open");
+        addSectionForm.reset();
+        sectionSlugInput.dataset.userEdited = "";
+        addSectionMessage.textContent = "";
+        addSectionMessage.className = "admin-form-message";
+      }
+
+      async function refreshRenderedSections() {
+        const sections = await loadSectionsFromDatabase();
+        const products = getProductsFromWindow();
+        renderSections(products, sections);
+      }
+
+      openModalBtn?.addEventListener("click", openModal);
+      closeModalBtn?.addEventListener("click", closeModal);
+      cancelModalBtn?.addEventListener("click", closeModal);
+
+      modal?.addEventListener("click", (e) => {
+        if (e.target === modal) closeModal();
+      });
+
+      sectionTitleInput?.addEventListener("input", () => {
+        if (!sectionSlugInput.dataset.userEdited) {
+          sectionSlugInput.value = slugify(sectionTitleInput.value);
+        }
+      });
+
+      sectionSlugInput?.addEventListener("input", () => {
+        sectionSlugInput.dataset.userEdited = sectionSlugInput.value.trim() ? "true" : "";
+      });
+
+      addSectionForm?.addEventListener("submit", async (e) => {
+        e.preventDefault();
+
+        if (!supabase) {
+          addSectionMessage.textContent = "Supabase не е зареден.";
+          addSectionMessage.className = "admin-form-message is-error";
+          return;
+        }
+
+        const title = sectionTitleInput.value.trim();
+        const matchCategory = sectionMatchCategoryInput.value.trim();
+        const description = sectionDescriptionInput.value.trim();
+        const slug = (sectionSlugInput.value.trim() || slugify(title)).toLowerCase();
+
+        if (!title || !matchCategory || !slug) {
+          addSectionMessage.textContent = "Попълни всички задължителни полета.";
+          addSectionMessage.className = "admin-form-message is-error";
+          return;
+        }
+
+        try {
+          addSectionMessage.textContent = "Записване...";
+          addSectionMessage.className = "admin-form-message";
+
+          const maxOrder = currentSections.length
+            ? Math.max(...currentSections.map(x => Number(x.sort_order || 0)))
+            : 0;
+
+          const { error } = await supabase
+            .from("page_sections")
+            .insert({
+              page_key: PAGE_KEY,
+              title,
+              slug,
+              match_category: matchCategory,
+              description,
+              sort_order: maxOrder + 1,
+              is_active: true
+            });
+
+          if (error) throw error;
+
+          addSectionMessage.textContent = "Категорията е добавена успешно.";
+          addSectionMessage.className = "admin-form-message is-success";
+
+          await refreshRenderedSections();
+
+          setTimeout(() => closeModal(), 700);
+        } catch (err) {
+          console.error(err);
+          addSectionMessage.textContent =
+            "Неуспешно добавяне. Провери page_sections и insert правата.";
+          addSectionMessage.className = "admin-form-message is-error";
+        }
+      });
+
+      (async () => {
+        await refreshRenderedSections();
+
+        const isAdmin = await detectAdmin();
+        if (isAdmin && adminTools) {
+          adminTools.hidden = false;
+          await refreshRenderedSections();
+        }
+
+        let tries = 0;
+        const maxTries = 30;
+        const timer = setInterval(() => {
+          tries += 1;
+          const dbProducts = getProductsFromWindow();
+
+          if (dbProducts.length) {
+            renderSections(dbProducts, currentSections);
+            clearInterval(timer);
+            return;
+          }
+
+          if (tries >= maxTries) {
+            clearInterval(timer);
+          }
+        }, 300);
+      })();
+    });
+  </script>
+</body>
+</html>

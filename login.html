@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blaze Wear · Вход</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/auth.css">
+</head>
+<body class="auth-page">
+  <header class="site-header">
+    <div class="header-inner">
+
+      <div class="header-left">
+        <a href="index.html" class="brand">
+          <img
+            src="https://i.postimg.cc/QthCGNqV/logo.png"
+            alt="Blaze Wear logo"
+            class="logo-img"
+            height="36"
+            width="36"
+          >
+          <span class="logo-text">Blaze Wear</span>
+        </a>
+      </div>
+
+      <div class="header-center">
+        <div class="nav-shell">
+          <nav class="nav nav-primary" aria-label="Main Sections">
+            <ul>
+              <li><a href="index.html">Начало</a></li>
+              <li><a href="men.html">Мъже</a></li>
+              <li><a href="women.html">Жени</a></li>
+              <li><a href="kids.html">Деца</a></li>
+            </ul>
+          </nav>
+
+          <nav class="nav nav-secondary" aria-label="Category Navigation">
+            <ul>
+              <li><a href="category-all.html?cat=new">Нови</a></li>
+
+              <li class="has-dropdown has-mega">
+                <a href="category-all.html?cat=clothes">Дрехи</a>
+                <div class="mega-menu">
+                  <div class="mega-col">
+                    <h4>Горни</h4>
+                    <a href="category-all.html?cat=tshirts">Тениски</a>
+                    <a href="category-all.html?cat=sweatshirts">Блузи &amp; суитшърти</a>
+                    <a href="category-all.html?cat=shirts">Ризи</a>
+                    <a href="category-all.html?cat=jackets">Якета &amp; палта</a>
+                  </div>
+                  <div class="mega-col">
+                    <h4>Долни</h4>
+                    <a href="category-all.html?cat=jeans">Дънки</a>
+                    <a href="category-all.html?cat=pants">Панталони</a>
+                    <a href="category-all.html?cat=skirts">Поли</a>
+                  </div>
+                  <div class="mega-col">
+                    <h4>Препоръчваме</h4>
+                    <a href="category-all.html?cat=bestsellers">Best sellers</a>
+                    <a href="category-all.html?cat=new">Нови колекции</a>
+                    <a href="category-all.html?cat=streetwear">Streetwear picks</a>
+                  </div>
+                </div>
+              </li>
+
+              <li class="has-dropdown has-mega">
+                <a href="category-all.html?cat=shoes">Обувки</a>
+                <div class="mega-menu">
+                  <div class="mega-col">
+                    <h4>Маратонки</h4>
+                    <a href="category-all.html?cat=lifestyleSneakers">Lifestyle</a>
+                    <a href="category-all.html?cat=runningSneakers">Running</a>
+                  </div>
+                  <div class="mega-col">
+                    <h4>Боти &amp; ботуши</h4>
+                    <a href="category-all.html?cat=everydayBoots">Ежедневни</a>
+                    <a href="category-all.html?cat=treckingBoots">Трекинг</a>
+                  </div>
+                  <div class="mega-col">
+                    <h4>Акценти</h4>
+                    <a href="category-all.html?cat=premiumShoes">Premium модели</a>
+                    <a href="category-all.html?cat=outdoorShoes">Outdoor</a>
+                  </div>
+                </div>
+              </li>
+
+              <li class="has-dropdown has-mega">
+                <a href="category-all.html?cat=accessories">Аксесоари</a>
+                <div class="mega-menu">
+                  <div class="mega-col">
+                    <h4>Street essentials</h4>
+                    <a href="category-all.html?cat=streetHat">Шапки</a>
+                    <a href="category-all.html?cat=streetBackpacks">Раници</a>
+                    <a href="category-all.html?cat=streetBags">Чанти</a>
+                    <a href="category-all.html?cat=belts">Колани</a>
+                  </div>
+                  <div class="mega-col">
+                    <h4>Зима</h4>
+                    <a href="category-all.html?cat=winterScarves">Шалове</a>
+                    <a href="category-all.html?cat=winterGloves">Ръкавици</a>
+                    <a href="category-all.html?cat=winterHatsAndHoods">Шапки &amp; качулки</a>
+                  </div>
+                  <div class="mega-col">
+                    <h4>Още</h4>
+                    <a href="category-all.html?cat=allAccessories">Всички аксесоари</a>
+                  </div>
+                </div>
+              </li>
+
+              <li><a href="category-all.html?cat=sport">Спорт</a></li>
+              <li><a href="category-all.html?cat=sale" class="nav-sale">Разпродажба</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+
+      <div class="header-right">
+        <div class="site-search" data-site-search>
+          <button class="icon-btn search-toggle" aria-label="Търсене" aria-expanded="false" type="button">🔍</button>
+          <form class="search-form" role="search" aria-label="Търсене на продукти">
+            <input class="search-input" type="search" placeholder="Търси продукт…" autocomplete="off" aria-label="Въведи търсене">
+          </form>
+          <div class="search-results" role="listbox" aria-label="Резултати от търсенето"></div>
+        </div>
+
+        <div class="account-wrap" id="accountWrap">
+          <button
+            class="icon-btn account-btn"
+            id="accountBtn"
+            aria-label="profile"
+            aria-haspopup="menu"
+            aria-expanded="false"
+            type="button"
+          >
+            👤
+          </button>
+
+          <div class="account-pop" role="menu" aria-label="Account menu">
+            <div class="account-pop-title">Моят акаунт</div>
+
+            <div class="account-actions" id="accountActions">
+              <a class="account-action primary" href="login.html">Влез в акаунта си</a>
+              <a class="account-action" href="register.html">Нов акаунт</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="auth-wrap">
+    <div class="auth-shell">
+      <div class="auth-card auth-hero">
+        <div class="auth-badge">
+          <span style="font-size: 32px;">🔥</span>
+        </div>
+        <div class="auth-kicker">BLAZE WEAR</div>
+        <h2 class="auth-title">Разпали стила си</h2>
+        <p class="auth-sub">
+          Открий ексклузивни модели, които горят с модерен дизайн и безупречно качество.
+        </p>
+      </div>
+
+      <div class="auth-card auth-form-card">
+        <div class="auth-form-head">
+          <h1>Добре дошли</h1>
+          <p>Влезте в своя акаунт</p>
+        </div>
+
+        <div id="loginMessage"></div>
+
+        <form class="auth-form" id="loginForm">
+          <div class="auth-field">
+            <label for="email">Имейл</label>
+            <div class="auth-input">
+              <span class="icon">📧</span>
+              <input type="email" id="email" name="email" placeholder="your@email.com" autocomplete="email">
+            </div>
+            <div class="auth-error" id="emailError"></div>
+          </div>
+
+          <div class="auth-field">
+            <label for="password">Парола</label>
+            <div class="auth-input">
+              <span class="icon">🔒</span>
+              <input type="password" id="password" name="password" placeholder="••••••••" autocomplete="current-password">
+            </div>
+            <div class="auth-error" id="passwordError"></div>
+          </div>
+
+          <div class="auth-row">
+            <label class="auth-check">
+              <input type="checkbox" id="remember"> Запомни ме
+            </label>
+            <a href="#" class="auth-link" id="forgotPasswordLink">Забравена парола?</a>
+          </div>
+
+          <button type="submit" class="auth-btn" id="loginBtn">Вход</button>
+        </form>
+
+        <div class="auth-alt" style="margin-top: 16px; text-align: center;">
+          Нямате акаунт? <a href="register.html">Регистрация</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="forgotModal" class="forgot-modal" aria-hidden="true">
+    <div class="forgot-backdrop" data-close-forgot="true"></div>
+
+    <div class="forgot-panel" role="dialog" aria-modal="true" aria-labelledby="forgotTitle">
+      <button type="button" class="forgot-close" id="forgotCloseBtn" aria-label="Затвори">×</button>
+
+      <h3 id="forgotTitle">Забравена парола</h3>
+      <p class="forgot-sub">
+        Въведи имейла си и ще ти изпратим линк за смяна на паролата.
+      </p>
+
+      <div id="forgotMessage"></div>
+
+      <form id="forgotForm" class="forgot-form">
+        <div class="auth-field">
+          <label for="forgotEmail">Имейл</label>
+          <div class="auth-input">
+            <span class="icon">📧</span>
+            <input type="email" id="forgotEmail" name="forgotEmail" placeholder="your@email.com" autocomplete="email">
+          </div>
+          <div class="auth-error" id="forgotEmailError"></div>
+        </div>
+
+        <button type="submit" class="auth-btn" id="forgotSendBtn">
+          Изпрати линк
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <span class="logo-icon">🔥</span> <strong>BlazeWear</strong> — All rights reserved
+      </div>
+      <div class="footer-center">
+        <nav class="footer-nav">
+          <a href="index.html">Начало</a> ·
+          <a href="about.html">Относно</a> ·
+          <a href="shop.html">Магазин</a>
+        </nav>
+      </div>
+      <div class="footer-right">
+        <div class="contacts">
+          <div>contact@blazewear.example</div>
+          <div>+359 88 000 0000</div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/supabaseClient.js"></script>
+  <script src="js/supabase-products.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/login.js"></script>
+
+  
+</body>
+</html>
